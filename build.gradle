@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.github.debris'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.seedfinding.com' }
+    maven { url = 'https://maven.latticg.com' }
+    maven { url = 'https://www.jitpack.io' }
+    maven { url = 'https://maven.xpple.dev/maven2' }
+    maven { url = 'https://libraries.minecraft.net' }
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    implementation('com.seedfinding:mc_math:LATEST')
+    implementation('com.seedfinding:mc_seed:LATEST')
+    implementation('com.seedfinding:mc_core:LATEST')
+    implementation('com.seedfinding:mc_terrain:LATEST')
+    implementation('com.seedfinding:mc_biome:LATEST')
+    implementation('com.seedfinding:mc_feature:LATEST')
+    implementation('com.seedfinding:mc_reversal:LATEST')
+    implementation('com.seedfinding:mc_noise:LATEST')
+    implementation('com.seedfinding:latticg:1.06@jar')
+
+    implementation("dev.xpple:cubiomes:0.0.0-2026.9.22.1790089484+18edd56575a60fe7129705bf972de0a511437527")
+}
+
+test {
+    useJUnitPlatform()
+}
