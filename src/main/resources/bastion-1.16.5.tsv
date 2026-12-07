@@ -1,0 +1,875 @@
+# Java Edition 1.16.5 Bastion*Pools/BastionPieces and structures/bastion NBT
+# Pools: id, fallback, then pairs of template id and weight
+# Templates: id and size, followed by their jigsaws and mobs
+# Jigsaws: block position, front, top, pool, name, target, rollable
+# Mobs: id, block position, precise position, yaw, pitch, persistent, cannot be hunted, main hand
+pool	minecraft:empty	minecraft:empty
+pool	minecraft:bastion/bridge/starting_pieces	minecraft:empty	minecraft:bastion/bridge/starting_pieces/entrance	1	minecraft:bastion/bridge/starting_pieces/entrance_face	1
+pool	minecraft:bastion/bridge/bridge_pieces	minecraft:empty	minecraft:bastion/bridge/bridge_pieces/bridge	1
+pool	minecraft:bastion/bridge/legs	minecraft:empty	minecraft:bastion/bridge/legs/leg_0	1	minecraft:bastion/bridge/legs/leg_1	1
+pool	minecraft:bastion/bridge/walls	minecraft:empty	minecraft:bastion/bridge/walls/wall_base_0	1	minecraft:bastion/bridge/walls/wall_base_1	1
+pool	minecraft:bastion/bridge/ramparts	minecraft:empty	minecraft:bastion/bridge/ramparts/rampart_0	1	minecraft:bastion/bridge/ramparts/rampart_1	1
+pool	minecraft:bastion/bridge/rampart_plates	minecraft:empty	minecraft:bastion/bridge/rampart_plates/plate_0	1
+pool	minecraft:bastion/bridge/connectors	minecraft:empty	minecraft:bastion/bridge/connectors/back_bridge_top	1	minecraft:bastion/bridge/connectors/back_bridge_bottom	1
+pool	minecraft:bastion/hoglin_stable/starting_pieces	minecraft:empty	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_0	1	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_1	1	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_2	1	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_3	1	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_4	1
+pool	minecraft:bastion/hoglin_stable/mirrored_starting_pieces	minecraft:empty	minecraft:bastion/hoglin_stable/starting_pieces/stairs_0_mirrored	1	minecraft:bastion/hoglin_stable/starting_pieces/stairs_1_mirrored	1	minecraft:bastion/hoglin_stable/starting_pieces/stairs_2_mirrored	1	minecraft:bastion/hoglin_stable/starting_pieces/stairs_3_mirrored	1	minecraft:bastion/hoglin_stable/starting_pieces/stairs_4_mirrored	1
+pool	minecraft:bastion/hoglin_stable/wall_bases	minecraft:empty	minecraft:bastion/hoglin_stable/walls/wall_base	1
+pool	minecraft:bastion/hoglin_stable/walls	minecraft:empty	minecraft:bastion/hoglin_stable/walls/side_wall_0	1	minecraft:bastion/hoglin_stable/walls/side_wall_1	1
+pool	minecraft:bastion/hoglin_stable/stairs	minecraft:empty	minecraft:bastion/hoglin_stable/stairs/stairs_1_0	1	minecraft:bastion/hoglin_stable/stairs/stairs_1_1	1	minecraft:bastion/hoglin_stable/stairs/stairs_1_2	1	minecraft:bastion/hoglin_stable/stairs/stairs_1_3	1	minecraft:bastion/hoglin_stable/stairs/stairs_1_4	1	minecraft:bastion/hoglin_stable/stairs/stairs_2_0	1	minecraft:bastion/hoglin_stable/stairs/stairs_2_1	1	minecraft:bastion/hoglin_stable/stairs/stairs_2_2	1	minecraft:bastion/hoglin_stable/stairs/stairs_2_3	1	minecraft:bastion/hoglin_stable/stairs/stairs_2_4	1	minecraft:bastion/hoglin_stable/stairs/stairs_3_0	1	minecraft:bastion/hoglin_stable/stairs/stairs_3_1	1	minecraft:bastion/hoglin_stable/stairs/stairs_3_2	1	minecraft:bastion/hoglin_stable/stairs/stairs_3_3	1	minecraft:bastion/hoglin_stable/stairs/stairs_3_4	1
+pool	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:empty	minecraft:bastion/hoglin_stable/small_stables/inner_0	1	minecraft:bastion/hoglin_stable/small_stables/inner_1	1	minecraft:bastion/hoglin_stable/small_stables/inner_2	1	minecraft:bastion/hoglin_stable/small_stables/inner_3	1
+pool	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:empty	minecraft:bastion/hoglin_stable/small_stables/outer_0	1	minecraft:bastion/hoglin_stable/small_stables/outer_1	1	minecraft:bastion/hoglin_stable/small_stables/outer_2	1	minecraft:bastion/hoglin_stable/small_stables/outer_3	1
+pool	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:empty	minecraft:bastion/hoglin_stable/large_stables/inner_0	1	minecraft:bastion/hoglin_stable/large_stables/inner_1	1	minecraft:bastion/hoglin_stable/large_stables/inner_2	1	minecraft:bastion/hoglin_stable/large_stables/inner_3	1	minecraft:bastion/hoglin_stable/large_stables/inner_4	1
+pool	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:empty	minecraft:bastion/hoglin_stable/large_stables/outer_0	1	minecraft:bastion/hoglin_stable/large_stables/outer_1	1	minecraft:bastion/hoglin_stable/large_stables/outer_2	1	minecraft:bastion/hoglin_stable/large_stables/outer_3	1	minecraft:bastion/hoglin_stable/large_stables/outer_4	1
+pool	minecraft:bastion/hoglin_stable/posts	minecraft:empty	minecraft:bastion/hoglin_stable/posts/stair_post	1	minecraft:bastion/hoglin_stable/posts/end_post	1
+pool	minecraft:bastion/hoglin_stable/ramparts	minecraft:empty	minecraft:bastion/hoglin_stable/ramparts/ramparts_1	1	minecraft:bastion/hoglin_stable/ramparts/ramparts_2	1	minecraft:bastion/hoglin_stable/ramparts/ramparts_3	1
+pool	minecraft:bastion/hoglin_stable/rampart_plates	minecraft:empty	minecraft:bastion/hoglin_stable/rampart_plates/rampart_plate_1	1
+pool	minecraft:bastion/hoglin_stable/connectors	minecraft:empty	minecraft:bastion/hoglin_stable/connectors/end_post_connector	1
+pool	minecraft:bastion/units/center_pieces	minecraft:empty	minecraft:bastion/units/center_pieces/center_0	1	minecraft:bastion/units/center_pieces/center_1	1	minecraft:bastion/units/center_pieces/center_2	1
+pool	minecraft:bastion/units/pathways	minecraft:empty	minecraft:bastion/units/pathways/pathway_0	1	minecraft:bastion/units/pathways/pathway_wall_0	1
+pool	minecraft:bastion/units/walls/wall_bases	minecraft:empty	minecraft:bastion/units/walls/wall_base	1	minecraft:bastion/units/walls/connected_wall	1
+pool	minecraft:bastion/units/stages/stage_0	minecraft:empty	minecraft:bastion/units/stages/stage_0_0	1	minecraft:bastion/units/stages/stage_0_1	1	minecraft:bastion/units/stages/stage_0_2	1	minecraft:bastion/units/stages/stage_0_3	1
+pool	minecraft:bastion/units/stages/stage_1	minecraft:empty	minecraft:bastion/units/stages/stage_1_0	1	minecraft:bastion/units/stages/stage_1_1	1	minecraft:bastion/units/stages/stage_1_2	1	minecraft:bastion/units/stages/stage_1_3	1
+pool	minecraft:bastion/units/stages/rot/stage_1	minecraft:empty	minecraft:bastion/units/stages/rot/stage_1_0	1
+pool	minecraft:bastion/units/stages/stage_2	minecraft:empty	minecraft:bastion/units/stages/stage_2_0	1	minecraft:bastion/units/stages/stage_2_1	1
+pool	minecraft:bastion/units/stages/stage_3	minecraft:empty	minecraft:bastion/units/stages/stage_3_0	1	minecraft:bastion/units/stages/stage_3_1	1	minecraft:bastion/units/stages/stage_3_2	1	minecraft:bastion/units/stages/stage_3_3	1
+pool	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:bastion/units/fillers/stage_0	1
+pool	minecraft:bastion/units/edges	minecraft:empty	minecraft:bastion/units/edges/edge_0	1
+pool	minecraft:bastion/units/wall_units	minecraft:empty	minecraft:bastion/units/wall_units/unit_0	1
+pool	minecraft:bastion/units/edge_wall_units	minecraft:empty	minecraft:bastion/units/wall_units/edge_0_large	1
+pool	minecraft:bastion/units/ramparts	minecraft:empty	minecraft:bastion/units/ramparts/ramparts_0	1	minecraft:bastion/units/ramparts/ramparts_1	1	minecraft:bastion/units/ramparts/ramparts_2	1
+pool	minecraft:bastion/units/large_ramparts	minecraft:empty	minecraft:bastion/units/ramparts/ramparts_0	1
+pool	minecraft:bastion/units/rampart_plates	minecraft:empty	minecraft:bastion/units/rampart_plates/plate_0	1
+pool	minecraft:bastion/starts	minecraft:empty	minecraft:bastion/units/air_base	1	minecraft:bastion/hoglin_stable/air_base	1	minecraft:bastion/treasure/big_air_full	1	minecraft:bastion/bridge/starting_pieces/entrance_base	1
+pool	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:bastion/mobs/melee_piglin	1	minecraft:bastion/mobs/sword_piglin	4	minecraft:bastion/mobs/crossbow_piglin	4	minecraft:bastion/mobs/empty	1
+pool	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:bastion/mobs/hoglin	2	minecraft:bastion/mobs/empty	1
+pool	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:bastion/blocks/air	3	minecraft:bastion/blocks/gold	1
+pool	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:bastion/mobs/melee_piglin_always	1	minecraft:bastion/mobs/melee_piglin	5	minecraft:bastion/mobs/sword_piglin	1
+pool	minecraft:bastion/treasure/bases	minecraft:empty	minecraft:bastion/treasure/bases/lava_basin	1
+pool	minecraft:bastion/treasure/stairs	minecraft:empty	minecraft:bastion/treasure/stairs/lower_stairs	1
+pool	minecraft:bastion/treasure/bases/centers	minecraft:empty	minecraft:bastion/treasure/bases/centers/center_0	1	minecraft:bastion/treasure/bases/centers/center_1	1	minecraft:bastion/treasure/bases/centers/center_2	1	minecraft:bastion/treasure/bases/centers/center_3	1
+pool	minecraft:bastion/treasure/brains	minecraft:empty	minecraft:bastion/treasure/brains/center_brain	1
+pool	minecraft:bastion/treasure/walls	minecraft:empty	minecraft:bastion/treasure/walls/lava_wall	1	minecraft:bastion/treasure/walls/entrance_wall	1
+pool	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:bastion/treasure/walls/outer/top_corner	1	minecraft:bastion/treasure/walls/outer/mid_corner	1	minecraft:bastion/treasure/walls/outer/bottom_corner	1	minecraft:bastion/treasure/walls/outer/outer_wall	1	minecraft:bastion/treasure/walls/outer/medium_outer_wall	1	minecraft:bastion/treasure/walls/outer/tall_outer_wall	1
+pool	minecraft:bastion/treasure/walls/bottom	minecraft:empty	minecraft:bastion/treasure/walls/bottom/wall_0	1	minecraft:bastion/treasure/walls/bottom/wall_1	1	minecraft:bastion/treasure/walls/bottom/wall_2	1	minecraft:bastion/treasure/walls/bottom/wall_3	1
+pool	minecraft:bastion/treasure/walls/mid	minecraft:empty	minecraft:bastion/treasure/walls/mid/wall_0	1	minecraft:bastion/treasure/walls/mid/wall_1	1	minecraft:bastion/treasure/walls/mid/wall_2	1
+pool	minecraft:bastion/treasure/walls/top	minecraft:empty	minecraft:bastion/treasure/walls/top/main_entrance	1	minecraft:bastion/treasure/walls/top/wall_0	1	minecraft:bastion/treasure/walls/top/wall_1	1
+pool	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:bastion/treasure/connectors/center_to_wall_middle	1	minecraft:bastion/treasure/connectors/center_to_wall_top	1	minecraft:bastion/treasure/connectors/center_to_wall_top_entrance	1
+pool	minecraft:bastion/treasure/entrances	minecraft:empty	minecraft:bastion/treasure/entrances/entrance_0	1
+pool	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:bastion/treasure/ramparts/mid_wall_main	1	minecraft:bastion/treasure/ramparts/mid_wall_side	1	minecraft:bastion/treasure/ramparts/bottom_wall_0	1	minecraft:bastion/treasure/ramparts/top_wall	1	minecraft:bastion/treasure/ramparts/lava_basin_side	1	minecraft:bastion/treasure/ramparts/lava_basin_main	1
+pool	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:bastion/treasure/corners/bottom/corner_0	1	minecraft:bastion/treasure/corners/bottom/corner_1	1
+pool	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:bastion/treasure/corners/edges/bottom	1	minecraft:bastion/treasure/corners/edges/middle	1	minecraft:bastion/treasure/corners/edges/top	1
+pool	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:bastion/treasure/corners/middle/corner_0	1	minecraft:bastion/treasure/corners/middle/corner_1	1
+pool	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:bastion/treasure/corners/top/corner_0	1	minecraft:bastion/treasure/corners/top/corner_1	1
+pool	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:bastion/treasure/extensions/empty	1	minecraft:bastion/treasure/extensions/empty	1	minecraft:bastion/treasure/extensions/fire_room	1	minecraft:bastion/treasure/extensions/large_bridge_0	1	minecraft:bastion/treasure/extensions/large_bridge_1	1	minecraft:bastion/treasure/extensions/large_bridge_2	1	minecraft:bastion/treasure/extensions/large_bridge_3	1	minecraft:bastion/treasure/extensions/roofed_bridge	1	minecraft:bastion/treasure/extensions/empty	1
+pool	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:bastion/treasure/extensions/empty	1	minecraft:bastion/treasure/extensions/fire_room	1	minecraft:bastion/treasure/extensions/empty	1	minecraft:bastion/treasure/extensions/small_bridge_0	1	minecraft:bastion/treasure/extensions/small_bridge_1	1	minecraft:bastion/treasure/extensions/small_bridge_2	1	minecraft:bastion/treasure/extensions/small_bridge_3	1
+pool	minecraft:bastion/treasure/extensions/houses	minecraft:empty	minecraft:bastion/treasure/extensions/house_0	1	minecraft:bastion/treasure/extensions/house_1	1
+pool	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:bastion/treasure/roofs/wall_roof	1	minecraft:bastion/treasure/roofs/corner_roof	1	minecraft:bastion/treasure/roofs/center_roof	1
+template	minecraft:bastion/blocks/air	1	1	1
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:block_connector	minecraft:empty	0
+template	minecraft:bastion/blocks/gold	1	1	1
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:block_connector	minecraft:empty	0
+template	minecraft:bastion/bridge/bridge_pieces/bridge	31	19	16
+jigsaw	6	0	8	DOWN	WEST	minecraft:bastion/bridge/legs	minecraft:empty	minecraft:leg_connector	0
+jigsaw	24	0	8	DOWN	WEST	minecraft:bastion/bridge/legs	minecraft:empty	minecraft:leg_connector	0
+jigsaw	26	3	6	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	30	13	4	EAST	UP	minecraft:empty	minecraft:bridge_connector	minecraft:empty	1
+template	minecraft:bastion/bridge/connectors/back_bridge_bottom	8	8	19
+jigsaw	0	2	8	WEST	UP	minecraft:empty	minecraft:back_bridge_connector_bottom	minecraft:empty	1
+template	minecraft:bastion/bridge/connectors/back_bridge_top	8	11	19
+jigsaw	0	0	3	WEST	UP	minecraft:empty	minecraft:back_bridge_connector_top	minecraft:empty	1
+template	minecraft:bastion/bridge/legs/leg_0	3	22	3
+jigsaw	0	21	1	UP	WEST	minecraft:empty	minecraft:leg_connector	minecraft:empty	0
+template	minecraft:bastion/bridge/legs/leg_1	3	22	3
+jigsaw	0	21	1	UP	WEST	minecraft:empty	minecraft:leg_connector	minecraft:empty	0
+template	minecraft:bastion/bridge/rampart_plates/plate_0	2	19	16
+jigsaw	1	18	8	EAST	UP	minecraft:empty	minecraft:rampart_plate_connector	minecraft:empty	0
+template	minecraft:bastion/bridge/ramparts/rampart_0	16	22	16
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:ramparts	minecraft:empty	0
+jigsaw	14	2	9	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	13	4	6	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/bridge/ramparts/rampart_1	16	32	16
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:ramparts	minecraft:empty	0
+jigsaw	13	3	6	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	16	6	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	16	7	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	16	11	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	9	16	9	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	3	18	5	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	31	8	WEST	UP	minecraft:bastion/bridge/rampart_plates	minecraft:empty	minecraft:rampart_plate_connector	0
+template	minecraft:bastion/bridge/starting_pieces/entrance	17	32	32
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:entrance_base_connector	minecraft:empty	0
+jigsaw	16	0	11	EAST	UP	minecraft:bastion/bridge/connectors	minecraft:empty	minecraft:back_bridge_connector_top	1
+jigsaw	5	1	14	UP	WEST	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	1	19	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	1	16	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	10	1	15	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	12	1	15	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	2	11	WEST	UP	minecraft:bastion/bridge/bridge_pieces	minecraft:empty	minecraft:bridge_connector	1
+jigsaw	14	2	17	UP	NORTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	15	2	14	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	7	28	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	7	28	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	10	7	27	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	8	0	WEST	UP	minecraft:bastion/bridge/starting_pieces	minecraft:empty	minecraft:entrance_face	1
+jigsaw	12	8	28	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	14	4	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	11	14	4	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	12	15	4	UP	SOUTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	9	18	6	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	19	16	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	13	19	27	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/bridge/starting_pieces/entrance_base	16	32	32
+jigsaw	2	0	0	NORTH	UP	minecraft:bastion/bridge/walls	minecraft:empty	minecraft:wall_base_connector_right	0
+jigsaw	2	0	31	SOUTH	UP	minecraft:bastion/bridge/walls	minecraft:empty	minecraft:wall_base_connector_left	0
+jigsaw	2	24	19	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	24	16	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	5	24	18	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	24	16	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	25	15	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	6	25	16	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	11	25	15	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	15	26	16	EAST	UP	minecraft:bastion/bridge/connectors	minecraft:empty	minecraft:back_bridge_connector_bottom	1
+jigsaw	0	31	0	UP	WEST	minecraft:bastion/bridge/starting_pieces	minecraft:empty	minecraft:entrance_base_connector	0
+template	minecraft:bastion/bridge/starting_pieces/entrance_face	5	24	32
+jigsaw	4	0	0	EAST	UP	minecraft:empty	minecraft:entrance_face	minecraft:empty	1
+template	minecraft:bastion/bridge/walls/wall_base_0	16	24	16
+jigsaw	0	0	15	SOUTH	UP	minecraft:empty	minecraft:wall_base_connector_right	minecraft:empty	0
+jigsaw	5	1	12	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	5	3	8	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	23	0	UP	WEST	minecraft:bastion/bridge/ramparts	minecraft:empty	minecraft:ramparts	0
+template	minecraft:bastion/bridge/walls/wall_base_1	16	24	16
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:wall_base_connector_left	minecraft:empty	0
+jigsaw	0	23	0	UP	WEST	minecraft:bastion/bridge/ramparts	minecraft:empty	minecraft:ramparts	0
+template	minecraft:bastion/hoglin_stable/air_base	30	24	48
+jigsaw	0	0	24	NORTH	UP	minecraft:bastion/hoglin_stable/starting_pieces	minecraft:empty	minecraft:starting_stairs_connector	0
+jigsaw	0	0	25	WEST	UP	minecraft:bastion/hoglin_stable/wall_bases	minecraft:empty	minecraft:wall_base	1
+template	minecraft:bastion/hoglin_stable/connectors/end_post_connector	2	2	22
+jigsaw	0	1	0	NORTH	UP	minecraft:empty	minecraft:post_connector	minecraft:empty	1
+jigsaw	0	1	21	SOUTH	UP	minecraft:bastion/hoglin_stable/posts	minecraft:empty	minecraft:end_post_connector	1
+template	minecraft:bastion/hoglin_stable/large_stables/inner_0	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+template	minecraft:bastion/hoglin_stable/large_stables/inner_1	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	6	0	3	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/inner_2	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	6	0	4	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/inner_3	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	3	0	3	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	3	0	6	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/inner_4	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	7	0	4	UP	EAST	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/outer_0	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	4	0	4	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	7	0	2	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/outer_1	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	7	0	4	UP	EAST	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	8	0	1	UP	WEST	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/outer_2	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	5	0	2	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	6	0	3	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/large_stables/outer_3	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+template	minecraft:bastion/hoglin_stable/large_stables/outer_4	14	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+template	minecraft:bastion/hoglin_stable/posts/end_post	2	24	2
+jigsaw	0	23	0	NORTH	UP	minecraft:empty	minecraft:end_post_connector	minecraft:empty	1
+template	minecraft:bastion/hoglin_stable/posts/stair_post	2	24	10
+jigsaw	0	0	9	SOUTH	UP	minecraft:empty	minecraft:stair_post	minecraft:empty	1
+jigsaw	1	0	9	SOUTH	UP	minecraft:bastion/hoglin_stable/mirrored_starting_pieces	minecraft:empty	minecraft:stairs_mirrored	1
+jigsaw	0	23	9	SOUTH	UP	minecraft:bastion/hoglin_stable/connectors	minecraft:empty	minecraft:post_connector	1
+template	minecraft:bastion/hoglin_stable/rampart_plates/rampart_plate_1	2	19	16
+jigsaw	1	18	8	EAST	UP	minecraft:empty	minecraft:rampart_plate	minecraft:empty	0
+template	minecraft:bastion/hoglin_stable/ramparts/ramparts_1	16	32	16
+jigsaw	0	0	15	DOWN	WEST	minecraft:empty	minecraft:rampart	minecraft:empty	0
+jigsaw	10	3	6	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	5	3	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	3	10	11	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	3	10	12	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	16	9	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	9	16	11	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	10	16	7	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	18	11	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	31	8	WEST	UP	minecraft:bastion/hoglin_stable/rampart_plates	minecraft:empty	minecraft:rampart_plate	0
+template	minecraft:bastion/hoglin_stable/ramparts/ramparts_2	16	21	16
+jigsaw	0	0	15	DOWN	WEST	minecraft:empty	minecraft:rampart	minecraft:empty	0
+jigsaw	7	2	13	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	9	2	11	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	11	2	12	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/hoglin_stable/ramparts/ramparts_3	16	12	16
+jigsaw	0	0	15	DOWN	WEST	minecraft:empty	minecraft:rampart	minecraft:empty	0
+jigsaw	7	2	7	UP	WEST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	10	2	7	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/hoglin_stable/small_stables/inner_0	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	5	0	3	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/small_stables/inner_1	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	5	0	3	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	0	6	UP	NORTH	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+template	minecraft:bastion/hoglin_stable/small_stables/inner_2	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	4	0	2	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	6	0	4	UP	WEST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	0
+jigsaw	7	0	2	UP	WEST	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/hoglin_stable/small_stables/inner_3	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_left	minecraft:outer_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/outer	minecraft:inner_connector_right	minecraft:outer_connector_left	1
+jigsaw	5	0	5	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/small_stables/outer_0	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	6	0	3	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	7	0	1	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/small_stables/outer_1	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	2	0	1	UP	SOUTH	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	7	0	4	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/small_stables/outer_2	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	6	0	2	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/small_stables/outer_3	12	6	8
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:outer_connector_left	minecraft:empty	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:outer_connector_right	minecraft:empty	1
+jigsaw	4	0	6	UP	SOUTH	minecraft:bastion/mobs/hoglin	minecraft:empty	minecraft:mob_connector	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_1_0	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_bottom	minecraft:starting_stairs	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_top	minecraft:stair_2_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_1_1	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_bottom	minecraft:starting_stairs	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_top	minecraft:stair_2_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_1_2	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_bottom	minecraft:starting_stairs	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_top	minecraft:stair_2_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_1_3	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_bottom	minecraft:starting_stairs	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_top	minecraft:stair_2_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_1_4	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_bottom	minecraft:starting_stairs	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_1_top	minecraft:stair_2_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_2_0	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_bottom	minecraft:stair_1_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_top	minecraft:stair_3_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_2_1	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_bottom	minecraft:stair_1_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_top	minecraft:stair_3_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_2_2	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_bottom	minecraft:stair_1_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_top	minecraft:stair_3_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_2_3	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_bottom	minecraft:stair_1_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_top	minecraft:stair_3_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_2_4	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_bottom	minecraft:stair_1_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_2_top	minecraft:stair_3_bottom	0
+template	minecraft:bastion/hoglin_stable/stairs/stairs_3_0	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:empty	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_3_bottom	minecraft:stair_2_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:empty	minecraft:inner_connector_left	1
+template	minecraft:bastion/hoglin_stable/stairs/stairs_3_1	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:empty	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_3_bottom	minecraft:stair_2_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:empty	minecraft:inner_connector_left	1
+template	minecraft:bastion/hoglin_stable/stairs/stairs_3_2	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:empty	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_3_bottom	minecraft:stair_2_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:empty	minecraft:inner_connector_left	1
+template	minecraft:bastion/hoglin_stable/stairs/stairs_3_3	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:empty	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_3_bottom	minecraft:stair_2_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:empty	minecraft:inner_connector_left	1
+template	minecraft:bastion/hoglin_stable/stairs/stairs_3_4	14	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:empty	minecraft:inner_connector_right	1
+jigsaw	0	0	9	DOWN	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:stair_3_bottom	minecraft:stair_2_top	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:empty	minecraft:inner_connector_left	1
+template	minecraft:bastion/hoglin_stable/starting_pieces/stairs_0_mirrored	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:stairs_mirrored	minecraft:empty	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	14	5	6	UP	EAST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/stairs_1_mirrored	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	15	SOUTH	UP	minecraft:empty	minecraft:stairs_mirrored	minecraft:empty	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/stairs_2_mirrored	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:stairs_mirrored	minecraft:empty	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	14	5	6	UP	EAST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/stairs_3_mirrored	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:stairs_mirrored	minecraft:empty	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	14	5	6	UP	EAST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/stairs_4_mirrored	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:stairs_mirrored	minecraft:empty	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	14	5	6	UP	EAST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_0	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:starting_stairs_connector	minecraft:empty	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/posts	minecraft:starting_stairs	minecraft:stair_post	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_1	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:starting_stairs_connector	minecraft:empty	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/posts	minecraft:starting_stairs	minecraft:stair_post	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_2	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:starting_stairs_connector	minecraft:empty	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/posts	minecraft:empty	minecraft:stair_post	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_3	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:starting_stairs_connector	minecraft:empty	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/posts	minecraft:starting_stairs	minecraft:stair_post	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_4	15	6	16
+jigsaw	0	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/small_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_right	1
+jigsaw	0	0	7	SOUTH	UP	minecraft:empty	minecraft:starting_stairs_connector	minecraft:empty	0
+jigsaw	0	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/large_stables/inner	minecraft:stable_stairs	minecraft:inner_connector_left	1
+jigsaw	14	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/posts	minecraft:starting_stairs	minecraft:stair_post	1
+jigsaw	0	5	9	UP	WEST	minecraft:bastion/hoglin_stable/stairs	minecraft:starting_stairs	minecraft:stair_1_bottom	0
+template	minecraft:bastion/hoglin_stable/walls/side_wall_0	16	24	16
+jigsaw	0	0	15	WEST	UP	minecraft:empty	minecraft:side_wall	minecraft:empty	1
+jigsaw	15	0	15	EAST	UP	minecraft:empty	minecraft:side_wall	minecraft:empty	1
+jigsaw	11	1	8	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	5	11	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	5	7	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	23	0	UP	NORTH	minecraft:bastion/hoglin_stable/ramparts	minecraft:empty	minecraft:rampart	0
+template	minecraft:bastion/hoglin_stable/walls/side_wall_1	16	24	16
+jigsaw	0	0	15	WEST	UP	minecraft:empty	minecraft:side_wall	minecraft:empty	1
+jigsaw	15	0	15	EAST	UP	minecraft:empty	minecraft:side_wall	minecraft:empty	1
+jigsaw	12	1	7	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	4	8	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	11	4	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	11	5	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	11	6	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	23	0	UP	NORTH	minecraft:bastion/hoglin_stable/ramparts	minecraft:empty	minecraft:rampart	0
+template	minecraft:bastion/hoglin_stable/walls/wall_base	16	24	16
+jigsaw	13	0	0	NORTH	UP	minecraft:bastion/hoglin_stable/walls	minecraft:empty	minecraft:side_wall	1
+jigsaw	13	0	15	SOUTH	UP	minecraft:bastion/hoglin_stable/walls	minecraft:empty	minecraft:side_wall	1
+jigsaw	15	1	9	EAST	UP	minecraft:empty	minecraft:wall_base	minecraft:empty	1
+jigsaw	14	3	13	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	0
+jigsaw	0	23	15	UP	WEST	minecraft:bastion/hoglin_stable/ramparts	minecraft:empty	minecraft:rampart	0
+template	minecraft:bastion/mobs/crossbow_piglin	1	3	1
+jigsaw	0	0	0	DOWN	EAST	minecraft:empty	minecraft:mob_connector	minecraft:empty	1
+mob	minecraft:piglin	0	1	0	0.5272179407638271	1.0	0.46887144474230524	0.0	0.0	1	0	minecraft:crossbow
+template	minecraft:bastion/mobs/empty	1	1	1
+jigsaw	0	0	0	DOWN	NORTH	minecraft:empty	minecraft:mob_connector	minecraft:empty	1
+template	minecraft:bastion/mobs/hoglin	2	3	2
+jigsaw	0	0	1	DOWN	NORTH	minecraft:empty	minecraft:mob_connector	minecraft:empty	1
+mob	minecraft:hoglin	1	1	1	1.073411384585281	1.0	1.1394129662400587	0.0	0.0	1	1	minecraft:air
+template	minecraft:bastion/mobs/melee_piglin	1	3	1
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:mob_connector	minecraft:empty	1
+mob	minecraft:piglin_brute	0	1	0	0.4888331539427959	1.0	0.5101283104439602	0.0	0.0	1	0	minecraft:golden_axe
+template	minecraft:bastion/mobs/melee_piglin_always	1	3	1
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:melee_connector	minecraft:empty	1
+mob	minecraft:piglin_brute	0	1	0	0.514131830906629	1.0	0.4899480814774648	0.0	0.0	1	0	minecraft:golden_axe
+template	minecraft:bastion/mobs/sword_piglin	1	3	1
+jigsaw	0	0	0	DOWN	WEST	minecraft:empty	minecraft:mob_connector	minecraft:empty	1
+mob	minecraft:piglin	0	1	0	0.42657198469696844	1.0	0.343531353223554	0.0	0.0	1	0	minecraft:golden_sword
+template	minecraft:bastion/treasure/bases/centers/center_0	7	6	8
+jigsaw	1	2	5	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	6	2	2	EAST	UP	minecraft:empty	minecraft:treasure	minecraft:empty	1
+template	minecraft:bastion/treasure/bases/centers/center_1	7	6	8
+jigsaw	5	2	3	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	5	2	4	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	6	2	2	EAST	UP	minecraft:empty	minecraft:treasure	minecraft:empty	1
+template	minecraft:bastion/treasure/bases/centers/center_2	7	6	8
+jigsaw	1	1	1	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	4	1	6	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	6	2	2	EAST	UP	minecraft:empty	minecraft:treasure	minecraft:empty	1
+template	minecraft:bastion/treasure/bases/centers/center_3	7	6	8
+jigsaw	1	1	6	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	6	2	2	EAST	UP	minecraft:empty	minecraft:treasure	minecraft:empty	1
+template	minecraft:bastion/treasure/bases/lava_basin	24	11	24
+jigsaw	23	0	0	SOUTH	UP	minecraft:empty	minecraft:center_piece	minecraft:empty	0
+jigsaw	0	3	13	WEST	UP	minecraft:bastion/treasure/walls/bottom	minecraft:empty	minecraft:center_connector	1
+jigsaw	10	3	0	NORTH	UP	minecraft:bastion/treasure/walls/bottom	minecraft:empty	minecraft:center_connector	1
+jigsaw	13	3	23	SOUTH	UP	minecraft:bastion/treasure/walls/bottom	minecraft:empty	minecraft:center_connector	1
+jigsaw	15	3	10	WEST	UP	minecraft:bastion/treasure/bases/centers	minecraft:empty	minecraft:treasure	0
+jigsaw	23	3	10	EAST	UP	minecraft:bastion/treasure/walls/bottom	minecraft:empty	minecraft:center_connector	1
+jigsaw	11	10	4	UP	WEST	minecraft:bastion/treasure/stairs	minecraft:empty	minecraft:lower_stairs	0
+jigsaw	11	10	11	UP	NORTH	minecraft:bastion/treasure/brains	minecraft:empty	minecraft:center_brain	0
+jigsaw	12	10	8	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	12	10	20	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/treasure/big_air_full	38	48	38
+jigsaw	30	0	8	NORTH	UP	minecraft:bastion/treasure/bases	minecraft:empty	minecraft:center_piece	0
+jigsaw	20	35	0	NORTH	UP	minecraft:bastion/treasure/entrances	minecraft:empty	minecraft:entrance_bridge_connector	1
+template	minecraft:bastion/treasure/brains/center_brain	2	35	2
+jigsaw	0	0	0	DOWN	NORTH	minecraft:empty	minecraft:center_brain	minecraft:empty	0
+jigsaw	0	5	0	WEST	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:mid_connector	1
+jigsaw	0	5	1	SOUTH	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:mid_connector	1
+jigsaw	1	5	0	NORTH	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:mid_connector	1
+jigsaw	1	5	1	EAST	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:mid_connector	1
+jigsaw	0	20	0	WEST	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:top_connector	1
+jigsaw	0	20	1	SOUTH	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:top_connector	1
+jigsaw	1	20	0	NORTH	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:top_connector_entrance	1
+jigsaw	1	20	1	EAST	UP	minecraft:bastion/treasure/connectors	minecraft:empty	minecraft:top_connector	1
+jigsaw	1	34	0	UP	NORTH	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:center_roof_connector	0
+template	minecraft:bastion/treasure/connectors/center_to_wall_middle	11	1	1
+jigsaw	0	0	0	WEST	UP	minecraft:bastion/treasure/walls/mid	minecraft:empty	minecraft:center_connector	1
+jigsaw	10	0	0	EAST	UP	minecraft:empty	minecraft:mid_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/connectors/center_to_wall_top	11	1	1
+jigsaw	0	0	0	WEST	UP	minecraft:bastion/treasure/walls/top	minecraft:empty	minecraft:center_connector	1
+jigsaw	10	0	0	EAST	UP	minecraft:empty	minecraft:top_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/connectors/center_to_wall_top_entrance	11	1	1
+jigsaw	0	0	0	WEST	UP	minecraft:bastion/treasure/walls/top	minecraft:empty	minecraft:entrance_connector	1
+jigsaw	10	0	0	EAST	UP	minecraft:empty	minecraft:top_connector_entrance	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/bottom/corner_0	5	16	5
+jigsaw	2	0	0	NORTH	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:bottom_corner_wall_connector	1
+jigsaw	4	0	2	EAST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:bottom_corner_wall_connector	1
+jigsaw	0	4	3	WEST	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	1	4	4	SOUTH	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/bottom/corner_1	5	16	5
+jigsaw	0	0	2	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:bottom_corner_wall_connector	1
+jigsaw	2	0	0	NORTH	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:bottom_corner_wall_connector	1
+jigsaw	3	4	4	SOUTH	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	4	4	3	EAST	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/edges/bottom	2	16	2
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:bottom_edge_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/edges/middle	2	15	2
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:middle_edge_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/edges/top	2	17	2
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:top_edge_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/middle/corner_0	5	15	5
+jigsaw	0	0	2	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:middle_corner_wall_connector	1
+jigsaw	2	0	4	SOUTH	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:middle_corner_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	4	0	1	EAST	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/middle/corner_1	5	15	5
+jigsaw	0	0	2	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:middle_corner_wall_connector	1
+jigsaw	2	0	4	SOUTH	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:middle_corner_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	4	0	1	EAST	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/corners/top/corner_0	5	15	5
+jigsaw	0	0	2	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:top_corner_wall_connector	1
+jigsaw	2	0	0	NORTH	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:top_corner_wall_connector	1
+jigsaw	3	0	4	SOUTH	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	4	0	3	EAST	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	2	14	2	UP	NORTH	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:corner_roof_connector	1
+template	minecraft:bastion/treasure/corners/top/corner_1	5	15	5
+jigsaw	0	0	2	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:top_corner_wall_connector	1
+jigsaw	2	0	0	NORTH	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:top_corner_wall_connector	1
+jigsaw	3	0	4	SOUTH	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	4	0	3	EAST	UP	minecraft:empty	minecraft:corner_connector	minecraft:empty	1
+jigsaw	2	14	2	UP	NORTH	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:corner_roof_connector	1
+template	minecraft:bastion/treasure/entrances/entrance_0	19	18	20
+jigsaw	0	2	5	WEST	UP	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:bridge_wall_connector	1
+jigsaw	3	2	7	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	18	2	5	EAST	UP	minecraft:empty	minecraft:entrance_bridge_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/empty	1	1	1
+jigsaw	0	0	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/fire_room	10	10	10
+jigsaw	0	1	5	WEST	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/house_0	5	12	10
+jigsaw	0	0	1	WEST	UP	minecraft:empty	minecraft:house_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/house_1	5	12	10
+jigsaw	0	0	1	WEST	UP	minecraft:empty	minecraft:house_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/large_bridge_0	4	2	7
+jigsaw	3	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/large_bridge_1	4	2	5
+jigsaw	3	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/large_bridge_2	4	2	11
+jigsaw	3	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/large_bridge_3	4	2	16
+jigsaw	3	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/roofed_bridge	10	6	4
+jigsaw	0	5	0	WEST	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/small_bridge_0	3	2	4
+jigsaw	2	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/small_bridge_1	3	2	7
+jigsaw	2	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/small_bridge_2	3	2	5
+jigsaw	2	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/extensions/small_bridge_3	3	2	16
+jigsaw	2	1	0	NORTH	UP	minecraft:empty	minecraft:extension_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/ramparts/bottom_wall_0	16	24	14
+jigsaw	6	23	0	UP	NORTH	minecraft:empty	minecraft:ramparts_bottom_connector	minecraft:empty	0
+template	minecraft:bastion/treasure/ramparts/lava_basin_main	19	36	14
+jigsaw	0	29	0	WEST	UP	minecraft:empty	minecraft:lava_basin_connector_side	minecraft:empty	1
+jigsaw	18	29	13	EAST	UP	minecraft:bastion/treasure/walls	minecraft:empty	minecraft:lava_wall	1
+template	minecraft:bastion/treasure/ramparts/lava_basin_side	19	36	14
+jigsaw	0	29	0	WEST	UP	minecraft:empty	minecraft:lava_basin_connector_main	minecraft:empty	1
+jigsaw	18	29	13	EAST	UP	minecraft:bastion/treasure/walls	minecraft:empty	minecraft:lava_wall	1
+template	minecraft:bastion/treasure/ramparts/mid_wall_main	17	32	14
+jigsaw	7	0	0	DOWN	NORTH	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:ramparts_bottom_connector	0
+jigsaw	13	0	5	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	14	0	13	SOUTH	UP	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:rampart_mid_side_wall_connector	1
+jigsaw	16	5	0	EAST	UP	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:lava_basin_connector_main	1
+jigsaw	16	14	5	EAST	UP	minecraft:empty	minecraft:bridge_wall_connector	minecraft:empty	1
+jigsaw	11	28	4	UP	SOUTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	12	28	6	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	12	28	8	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	31	0	UP	NORTH	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:ramparts_top_connector	0
+template	minecraft:bastion/treasure/ramparts/mid_wall_side	17	31	14
+jigsaw	7	0	0	DOWN	NORTH	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:ramparts_bottom_connector	0
+jigsaw	12	0	3	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	16	0	0	NORTH	UP	minecraft:empty	minecraft:rampart_mid_side_wall_connector	minecraft:empty	1
+jigsaw	16	5	0	EAST	UP	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:lava_basin_connector_side	1
+jigsaw	15	8	7	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	11	27	5	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	11	27	9	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	13	27	7	UP	WEST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	7	30	0	UP	NORTH	minecraft:bastion/treasure/ramparts	minecraft:empty	minecraft:ramparts_top_connector	0
+template	minecraft:bastion/treasure/ramparts/top_wall	17	18	14
+jigsaw	7	0	0	DOWN	NORTH	minecraft:empty	minecraft:ramparts_top_connector	minecraft:empty	0
+template	minecraft:bastion/treasure/roofs/center_roof	24	2	24
+jigsaw	11	0	11	DOWN	WEST	minecraft:empty	minecraft:center_roof_connector	minecraft:empty	0
+template	minecraft:bastion/treasure/roofs/corner_roof	5	2	5
+jigsaw	2	0	2	DOWN	SOUTH	minecraft:empty	minecraft:corner_roof_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/roofs/wall_roof	5	2	24
+jigsaw	0	0	0	DOWN	NORTH	minecraft:empty	minecraft:wall_roof_connector	minecraft:empty	0
+template	minecraft:bastion/treasure/stairs/lower_stairs	2	5	5
+jigsaw	0	0	4	DOWN	WEST	minecraft:empty	minecraft:lower_stairs	minecraft:empty	0
+template	minecraft:bastion/treasure/walls/bottom/wall_0	5	16	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:medium_outer_wall_connector	1
+jigsaw	4	3	13	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	3	4	0	NORTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	4	23	SOUTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	2	5	3	UP	SOUTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	2	5	22	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	15	2	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	15	19	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+template	minecraft:bastion/treasure/walls/bottom/wall_1	5	16	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:medium_outer_wall_connector	1
+jigsaw	4	3	13	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	3	4	0	NORTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	4	23	SOUTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	1	5	3	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	1	5	5	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	11	5	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	11	16	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	15	6	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	15	19	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+template	minecraft:bastion/treasure/walls/bottom/wall_2	5	16	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:medium_outer_wall_connector	1
+jigsaw	4	3	13	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	3	4	0	NORTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	4	23	SOUTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	1	5	6	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	1	5	20	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	5	15	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/treasure/walls/bottom/wall_3	5	16	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:medium_outer_wall_connector	1
+jigsaw	4	3	13	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	3	4	0	NORTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	4	23	SOUTH	UP	minecraft:bastion/treasure/corners/bottom	minecraft:empty	minecraft:corner_connector	1
+jigsaw	2	5	4	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	5	20	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/treasure/walls/entrance_wall	2	17	24
+jigsaw	1	0	23	EAST	UP	minecraft:empty	minecraft:entrance_wall_connector	minecraft:empty	1
+jigsaw	0	4	10	WEST	UP	minecraft:bastion/treasure/entrances	minecraft:empty	minecraft:entrance_bridge_connector	1
+template	minecraft:bastion/treasure/walls/lava_wall	2	36	14
+jigsaw	0	29	13	WEST	UP	minecraft:empty	minecraft:lava_wall	minecraft:empty	1
+template	minecraft:bastion/treasure/walls/mid/wall_0	5	15	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:outer_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	0	23	SOUTH	UP	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:corner_connector	1
+jigsaw	4	0	11	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	1	1	10	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	1	1	13	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	4	6	10	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	2	10	21	UP	WEST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	0
+jigsaw	4	10	2	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	10	15	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	10	19	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	3	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	17	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+template	minecraft:bastion/treasure/walls/mid/wall_1	5	15	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:outer_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	0	23	SOUTH	UP	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:corner_connector	1
+jigsaw	4	0	11	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	4	0	17	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	1	6	1	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	1	6	4	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	6	10	EAST	UP	minecraft:bastion/treasure/extensions/large_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	2	10	20	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	14	2	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	6	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	15	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	19	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+template	minecraft:bastion/treasure/walls/mid/wall_2	5	15	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:outer_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	0	23	SOUTH	UP	minecraft:bastion/treasure/corners/middle	minecraft:empty	minecraft:corner_connector	1
+jigsaw	4	0	11	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	1	10	16	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	1	10	22	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	10	2	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	10	19	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+template	minecraft:bastion/treasure/walls/outer/bottom_corner	2	16	5
+jigsaw	0	0	2	WEST	UP	minecraft:empty	minecraft:bottom_corner_wall_connector	minecraft:empty	1
+jigsaw	0	0	4	SOUTH	UP	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:bottom_edge_connector	1
+jigsaw	1	0	0	NORTH	UP	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:bottom_edge_connector	1
+template	minecraft:bastion/treasure/walls/outer/medium_outer_wall	2	16	24
+jigsaw	1	0	23	EAST	UP	minecraft:empty	minecraft:medium_outer_wall_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/walls/outer/mid_corner	5	15	2
+jigsaw	0	0	0	WEST	UP	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:middle_edge_connector	1
+jigsaw	2	0	1	SOUTH	UP	minecraft:empty	minecraft:middle_corner_wall_connector	minecraft:empty	1
+jigsaw	4	0	1	EAST	UP	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:middle_edge_connector	1
+template	minecraft:bastion/treasure/walls/outer/outer_wall	2	15	24
+jigsaw	1	0	23	EAST	UP	minecraft:empty	minecraft:outer_wall_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/walls/outer/tall_outer_wall	2	17	24
+jigsaw	1	0	23	EAST	UP	minecraft:empty	minecraft:tall_outer_wall_connector	minecraft:empty	1
+template	minecraft:bastion/treasure/walls/outer/top_corner	2	17	5
+jigsaw	0	0	2	WEST	UP	minecraft:empty	minecraft:top_corner_wall_connector	minecraft:empty	1
+jigsaw	0	0	4	SOUTH	UP	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:top_edge_connector	1
+jigsaw	1	0	0	NORTH	UP	minecraft:bastion/treasure/corners/edges	minecraft:empty	minecraft:top_edge_connector	1
+template	minecraft:bastion/treasure/walls/top/main_entrance	5	15	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls	minecraft:empty	minecraft:entrance_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	0	23	SOUTH	UP	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:corner_connector	1
+jigsaw	4	0	11	EAST	UP	minecraft:empty	minecraft:entrance_connector	minecraft:empty	1
+jigsaw	2	4	10	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	4	12	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	3	4	11	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:melee_connector	1
+jigsaw	4	4	10	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	4	15	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	4	19	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	9	2	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	9	6	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	0	14	0	UP	NORTH	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:wall_roof_connector	0
+template	minecraft:bastion/treasure/walls/top/wall_0	5	15	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:tall_outer_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	0	23	SOUTH	UP	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:corner_connector	1
+jigsaw	4	0	11	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	4	3	8	EAST	UP	minecraft:bastion/treasure/extensions/houses	minecraft:empty	minecraft:house_connector	1
+jigsaw	0	14	0	UP	NORTH	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:wall_roof_connector	0
+jigsaw	4	14	2	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	6	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	15	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	14	19	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+template	minecraft:bastion/treasure/walls/top/wall_1	5	15	24
+jigsaw	0	0	23	WEST	UP	minecraft:bastion/treasure/walls/outer	minecraft:empty	minecraft:tall_outer_wall_connector	1
+jigsaw	3	0	0	NORTH	UP	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:corner_connector	1
+jigsaw	3	0	23	SOUTH	UP	minecraft:bastion/treasure/corners/top	minecraft:empty	minecraft:corner_connector	1
+jigsaw	4	0	11	EAST	UP	minecraft:empty	minecraft:center_connector	minecraft:empty	1
+jigsaw	2	4	3	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	4	5	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	4	15	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	4	4	19	EAST	UP	minecraft:bastion/treasure/extensions/small_pool	minecraft:empty	minecraft:extension_connector	1
+jigsaw	0	14	0	UP	NORTH	minecraft:bastion/treasure/roofs	minecraft:empty	minecraft:wall_roof_connector	0
+template	minecraft:bastion/units/air_base	46	24	46
+jigsaw	25	0	23	WEST	UP	minecraft:bastion/units/center_pieces	minecraft:empty	minecraft:center_piece_connector	1
+jigsaw	0	1	23	WEST	UP	minecraft:bastion/units/walls/wall_bases	minecraft:edge_wall_exit	minecraft:wall_base	1
+jigsaw	0	1	24	DOWN	WEST	minecraft:bastion/units/edge_wall_units	minecraft:empty	minecraft:edge_wall_unit_connector	0
+template	minecraft:bastion/units/center_pieces/center_0	11	7	11
+jigsaw	5	0	4	EAST	UP	minecraft:empty	minecraft:center_piece_connector	minecraft:empty	1
+jigsaw	0	1	4	WEST	UP	minecraft:bastion/units/pathways	minecraft:center_piece_wall	minecraft:ground_pathway_entrance_wall	0
+jigsaw	0	1	6	WEST	UP	minecraft:bastion/units/pathways	minecraft:center_piece_wall	minecraft:ground_pathway_entrance_wall	0
+jigsaw	4	1	0	NORTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	4	1	10	SOUTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	6	1	0	NORTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	6	1	10	SOUTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	10	1	4	EAST	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	10	1	5	EAST	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	10	1	6	EAST	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+template	minecraft:bastion/units/center_pieces/center_1	11	8	11
+jigsaw	5	0	4	EAST	UP	minecraft:empty	minecraft:center_piece_connector	minecraft:empty	1
+jigsaw	0	1	4	WEST	UP	minecraft:bastion/units/pathways	minecraft:center_piece_wall	minecraft:ground_pathway_entrance_wall	0
+jigsaw	0	1	6	WEST	UP	minecraft:bastion/units/pathways	minecraft:center_piece_wall	minecraft:ground_pathway_entrance_wall	0
+jigsaw	4	1	0	NORTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	5	1	10	SOUTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	6	1	0	NORTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	10	1	6	EAST	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+template	minecraft:bastion/units/center_pieces/center_2	11	8	11
+jigsaw	5	0	4	EAST	UP	minecraft:empty	minecraft:center_piece_connector	minecraft:empty	1
+jigsaw	0	1	4	WEST	UP	minecraft:bastion/units/pathways	minecraft:center_piece_wall	minecraft:ground_pathway_entrance_wall	0
+jigsaw	0	1	6	WEST	UP	minecraft:bastion/units/pathways	minecraft:center_piece_wall	minecraft:ground_pathway_entrance_wall	0
+jigsaw	4	1	0	NORTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	5	1	10	SOUTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	6	1	0	NORTH	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+jigsaw	10	1	6	EAST	UP	minecraft:bastion/units/pathways	minecraft:center_piece	minecraft:ground_pathway_entrance	0
+template	minecraft:bastion/units/edges/edge_0	12	7	8
+jigsaw	0	1	5	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	3	1	0	NORTH	UP	minecraft:empty	minecraft:edge_entry	minecraft:empty	1
+jigsaw	8	1	0	NORTH	UP	minecraft:empty	minecraft:edge_entry	minecraft:empty	1
+jigsaw	11	1	3	EAST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	4	6	3	UP	EAST	minecraft:empty	minecraft:empty	minecraft:empty	1
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/fillers/stage_0	12	7	8
+jigsaw	0	1	3	WEST	UP	minecraft:empty	minecraft:filler_0_entry	minecraft:empty	1
+jigsaw	0	1	5	WEST	UP	minecraft:empty	minecraft:filler_0_entry	minecraft:empty	1
+jigsaw	5	1	0	NORTH	UP	minecraft:empty	minecraft:filler_0_entry	minecraft:empty	1
+jigsaw	9	1	0	NORTH	UP	minecraft:empty	minecraft:filler_0_entry	minecraft:empty	1
+jigsaw	11	1	3	EAST	UP	minecraft:empty	minecraft:filler_0_entry	minecraft:empty	1
+jigsaw	11	1	4	EAST	UP	minecraft:empty	minecraft:filler_0_entry	minecraft:empty	1
+jigsaw	6	6	3	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/pathways/pathway_0	3	2	2
+jigsaw	1	1	0	NORTH	UP	minecraft:empty	minecraft:ground_pathway_entrance	minecraft:empty	0
+jigsaw	1	1	1	SOUTH	UP	minecraft:bastion/units/stages/stage_0	minecraft:ground_pathway_exit	minecraft:stage_0_entry	0
+template	minecraft:bastion/units/pathways/pathway_wall_0	3	2	2
+jigsaw	1	1	0	NORTH	UP	minecraft:empty	minecraft:ground_pathway_entrance_wall	minecraft:empty	0
+jigsaw	1	1	1	SOUTH	UP	minecraft:bastion/units/wall_units	minecraft:ground_pathway_exit	minecraft:wall_entry	0
+template	minecraft:bastion/units/rampart_plates/plate_0	5	19	16
+jigsaw	4	18	8	EAST	UP	minecraft:empty	minecraft:rampart_plate	minecraft:empty	0
+template	minecraft:bastion/units/ramparts/ramparts_0	16	32	16
+jigsaw	0	0	15	DOWN	WEST	minecraft:empty	minecraft:rampart	minecraft:empty	0
+jigsaw	7	16	9	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	8	16	5	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	9	16	12	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	10	16	9	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	0	31	8	WEST	UP	minecraft:bastion/units/rampart_plates	minecraft:empty	minecraft:rampart_plate	0
+template	minecraft:bastion/units/ramparts/ramparts_1	16	22	16
+jigsaw	0	0	15	DOWN	WEST	minecraft:empty	minecraft:rampart	minecraft:empty	0
+jigsaw	3	12	8	UP	EAST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+template	minecraft:bastion/units/ramparts/ramparts_2	16	12	16
+jigsaw	0	0	15	DOWN	WEST	minecraft:empty	minecraft:rampart	minecraft:empty	0
+template	minecraft:bastion/units/stages/rot/stage_1_0	12	7	8
+jigsaw	6	0	3	DOWN	NORTH	minecraft:empty	minecraft:stage_1_bottom	minecraft:empty	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_2	minecraft:stage_1_top	minecraft:stage_2_bottom	1
+template	minecraft:bastion/units/stages/stage_0_0	12	7	8
+jigsaw	7	0	6	UP	EAST	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	0	1	4	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	5	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	6	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	7	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	7	1	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	8	1	7	SOUTH	UP	minecraft:bastion/units/edges	minecraft:empty	minecraft:edge_entry	1
+jigsaw	11	1	4	EAST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/stages/stage_0_1	12	7	8
+jigsaw	0	1	3	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	5	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	6	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	7	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	8	1	7	SOUTH	UP	minecraft:bastion/units/edges	minecraft:empty	minecraft:edge_entry	1
+jigsaw	11	1	4	EAST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	4	3	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/stages/stage_0_2	12	7	8
+jigsaw	0	1	4	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	5	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	6	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	7	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	8	1	7	SOUTH	UP	minecraft:bastion/units/edges	minecraft:empty	minecraft:edge_entry	1
+jigsaw	11	1	4	EAST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	2	3	4	UP	WEST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	3	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	7	3	6	UP	NORTH	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/stages/stage_0_3	12	7	8
+jigsaw	0	1	4	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	5	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	6	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	6	1	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	7	1	0	NORTH	UP	minecraft:empty	minecraft:stage_0_entry	minecraft:empty	1
+jigsaw	8	1	7	SOUTH	UP	minecraft:bastion/units/edges	minecraft:empty	minecraft:edge_entry	1
+jigsaw	11	1	4	EAST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	0	3	6	UP	NORTH	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/stages/stage_1_0	12	7	8
+jigsaw	6	0	3	DOWN	NORTH	minecraft:empty	minecraft:stage_1_bottom	minecraft:stage_0_top	1
+jigsaw	7	0	5	UP	NORTH	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	3	1	1	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_2	minecraft:stage_1_top	minecraft:stage_2_bottom	1
+template	minecraft:bastion/units/stages/stage_1_1	12	7	8
+jigsaw	6	0	4	DOWN	EAST	minecraft:empty	minecraft:stage_1_bottom	minecraft:stage_0_top	1
+jigsaw	8	3	5	UP	EAST	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_2	minecraft:stage_1_top	minecraft:stage_2_bottom	1
+template	minecraft:bastion/units/stages/stage_1_2	12	7	8
+jigsaw	6	0	3	DOWN	EAST	minecraft:empty	minecraft:stage_1_bottom	minecraft:stage_0_top	1
+jigsaw	9	1	3	UP	NORTH	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	0
+jigsaw	5	6	4	UP	EAST	minecraft:bastion/units/stages/stage_2	minecraft:stage_1_top	minecraft:stage_2_bottom	1
+template	minecraft:bastion/units/stages/stage_1_3	12	7	8
+jigsaw	6	0	3	DOWN	EAST	minecraft:empty	minecraft:stage_1_bottom	minecraft:stage_0_top	1
+jigsaw	5	1	4	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	4	3	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	7	3	6	UP	EAST	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	6	6	4	UP	EAST	minecraft:bastion/units/stages/stage_2	minecraft:stage_1_top	minecraft:stage_2_bottom	1
+template	minecraft:bastion/units/stages/stage_2_0	12	7	8
+jigsaw	6	0	3	DOWN	NORTH	minecraft:empty	minecraft:stage_2_bottom	minecraft:stage_1_top	1
+jigsaw	2	1	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	5	6	4	UP	SOUTH	minecraft:bastion/units/stages/stage_3	minecraft:stage_2_top	minecraft:stage_3_bottom	1
+template	minecraft:bastion/units/stages/stage_2_1	12	7	8
+jigsaw	6	0	3	DOWN	NORTH	minecraft:empty	minecraft:stage_2_bottom	minecraft:stage_1_top	1
+jigsaw	2	1	1	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	5	6	4	UP	SOUTH	minecraft:bastion/units/stages/stage_3	minecraft:stage_2_top	minecraft:stage_3_bottom	1
+template	minecraft:bastion/units/stages/stage_3_0	12	3	8
+jigsaw	5	0	4	DOWN	NORTH	minecraft:empty	minecraft:stage_3_bottom	minecraft:stage_2_top	1
+template	minecraft:bastion/units/stages/stage_3_1	12	3	8
+jigsaw	1	0	2	UP	NORTH	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	0
+jigsaw	5	0	3	DOWN	EAST	minecraft:empty	minecraft:stage_3_bottom	minecraft:stage_2_top	1
+template	minecraft:bastion/units/stages/stage_3_2	12	3	8
+jigsaw	5	0	3	DOWN	EAST	minecraft:empty	minecraft:stage_3_bottom	minecraft:stage_2_top	1
+template	minecraft:bastion/units/stages/stage_3_3	12	3	8
+jigsaw	5	0	4	DOWN	EAST	minecraft:empty	minecraft:stage_3_bottom	minecraft:stage_2_top	1
+template	minecraft:bastion/units/wall_units/edge_0_large	12	7	9
+jigsaw	9	0	8	UP	SOUTH	minecraft:empty	minecraft:edge_wall_unit_connector	minecraft:empty	0
+jigsaw	0	1	1	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	6	1	0	NORTH	UP	minecraft:bastion/units/wall_units	minecraft:empty	minecraft:edge_wall_entry	1
+jigsaw	11	1	1	EAST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	5	6	2	UP	NORTH	minecraft:bastion/units/stages/rot/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	0
+template	minecraft:bastion/units/wall_units/unit_0	12	7	8
+jigsaw	10	0	5	UP	EAST	minecraft:bastion/blocks/gold	minecraft:empty	minecraft:block_connector	1
+jigsaw	0	1	3	WEST	UP	minecraft:bastion/units/fillers/stage_0	minecraft:empty	minecraft:filler_0_entry	1
+jigsaw	10	1	7	SOUTH	UP	minecraft:empty	minecraft:edge_wall_entry	minecraft:empty	1
+jigsaw	4	6	2	UP	EAST	minecraft:bastion/units/stages/stage_1	minecraft:stage_0_top	minecraft:stage_1_bottom	1
+template	minecraft:bastion/units/walls/connected_wall	16	24	16
+jigsaw	0	1	0	WEST	UP	minecraft:empty	minecraft:wall_connected_wall	minecraft:empty	1
+jigsaw	8	4	6	UP	WEST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	12	8	10	UP	NORTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	2	13	7	UP	WEST	minecraft:bastion/mobs/piglin_melee	minecraft:empty	minecraft:mob_connector	1
+jigsaw	15	23	15	UP	SOUTH	minecraft:bastion/units/ramparts	minecraft:wall	minecraft:rampart	0
+template	minecraft:bastion/units/walls/wall_base	16	24	16
+jigsaw	5	1	0	NORTH	UP	minecraft:bastion/units/edge_wall_units	minecraft:wall_base	minecraft:edge_wall_exit	1
+jigsaw	15	1	0	EAST	UP	minecraft:bastion/units/walls/wall_bases	minecraft:path_connected_wall	minecraft:wall_connected_wall	1
+jigsaw	2	2	3	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	5	10	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	0
+jigsaw	5	6	8	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	4	7	7	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	13	11	3	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	11	18	14	UP	EAST	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	12	18	12	UP	SOUTH	minecraft:bastion/mobs/piglin	minecraft:empty	minecraft:mob_connector	1
+jigsaw	15	23	15	UP	SOUTH	minecraft:bastion/units/large_ramparts	minecraft:wall	minecraft:rampart	0
