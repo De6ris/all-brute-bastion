@@ -63,6 +63,34 @@ public final class BastionRemnantGenerator {
 
     /** Generates a layout at an assumed start chunk using the lower 48 bits of the seed. */
     public static Bastion generateLayout(long structureSeed, int chunkX, int chunkZ) {
+        Assembly assembly = assemble(structureSeed, chunkX, chunkZ, true);
+        List<PlacedPiece> pieces = assembly.pieces;
+        Bounds bounds = pieces.getFirst().bounds;
+        List<Piece> result = new ArrayList<>(pieces.size());
+        List<MobSpawn> mobs = new ArrayList<>();
+        for (PlacedPiece piece : pieces) {
+            for (TemplateMob mob : piece.template.mobs) {
+                if (mob.isInDecorationHeight(piece.origin)) {
+                    mobs.add(mob.place(piece, result.size()));
+                }
+            }
+            result.add(new Piece(piece.template.id, piece.origin, piece.rotation, piece.bounds,
+                    GROUND_Y - piece.origin.getY(), piece.junctions));
+            bounds = bounds.union(piece.bounds);
+        }
+        return new Bastion(new CPos(chunkX, chunkZ), bounds.expand(START_BOX_PADDING), result, mobs);
+    }
+
+    /**
+     * Screens the layout at an assumed start chunk for at least one brute and zero ordinary piglins.
+     * Hoglins are allowed. Call {@link #generateAtChunk(long, int, int)} to verify a surviving start.
+     */
+    public static boolean hasOnlyBrutes(long structureSeed, int chunkX, int chunkZ) {
+        Assembly assembly = assemble(structureSeed, chunkX, chunkZ, false);
+        return !assembly.hasPiglin && assembly.hasBrute;
+    }
+
+    private static Assembly assemble(long structureSeed, int chunkX, int chunkZ, boolean keepLayout) {
         ChunkRand random = new ChunkRand();
         random.setCarverSeed(structureSeed, chunkX, chunkZ, VERSION);
 
@@ -80,33 +108,17 @@ public final class BastionRemnantGenerator {
         FreeSpace exterior = new FreeSpace(limits);
         exterior.occupied.add(rootBounds);
 
-        List<PlacedPiece> pieces = new ArrayList<>();
-        pieces.add(root);
+        Assembly assembly = new Assembly(keepLayout);
+        assembly.accept(root);
         Deque<PendingPiece> pending = new ArrayDeque<>();
         pending.addLast(new PendingPiece(root, exterior, 0));
-        while (!pending.isEmpty()) {
-            placeChildren(pending.removeFirst(), random, pieces, pending);
+        while (!pending.isEmpty() && !assembly.hasPiglin) {
+            placeChildren(pending.removeFirst(), random, assembly, pending);
         }
-
-        Bounds bounds = rootBounds;
-        List<Piece> result = new ArrayList<>(pieces.size());
-        List<MobSpawn> mobs = new ArrayList<>();
-        for (PlacedPiece piece : pieces) {
-            for (TemplateMob mob : piece.template.mobs) {
-                MobSpawn spawn = mob.place(piece, result.size());
-                // Biome.generate clips structure placement to Y=1..512 in each decoration chunk.
-                if (spawn.anchor.getY() >= 1 && spawn.anchor.getY() <= 512) {
-                    mobs.add(spawn);
-                }
-            }
-            result.add(new Piece(piece.template.id, piece.origin, piece.rotation, piece.bounds,
-                    GROUND_Y - piece.origin.getY(), piece.junctions));
-            bounds = bounds.union(piece.bounds);
-        }
-        return new Bastion(new CPos(chunkX, chunkZ), bounds.expand(START_BOX_PADDING), result, mobs);
+        return assembly;
     }
 
-    private static void placeChildren(PendingPiece state, ChunkRand random, List<PlacedPiece> pieces,
+    private static void placeChildren(PendingPiece state, ChunkRand random, Assembly assembly,
                                       Deque<PendingPiece> pending) {
         PlacedPiece parent = state.piece;
         FreeSpace interior = new FreeSpace(parent.bounds);
@@ -135,12 +147,16 @@ public final class BastionRemnantGenerator {
                 continue;
             }
 
+            if (!assembly.accept(child)) {
+                return;
+            }
             space.occupied.add(child.bounds);
-            int deltaY = child.origin.getY() - parent.origin.getY();
-            parent.junctions.add(new Junction(attachment.getX(), GROUND_Y, attachment.getZ(), deltaY));
-            int childSourceGroundY = GROUND_Y + parentConnector.getY() - attachment.getY();
-            child.junctions.add(new Junction(parentConnector.getX(), childSourceGroundY, parentConnector.getZ(), -deltaY));
-            pieces.add(child);
+            if (assembly.keepLayout) {
+                int deltaY = child.origin.getY() - parent.origin.getY();
+                parent.junctions.add(new Junction(attachment.getX(), GROUND_Y, attachment.getZ(), deltaY));
+                int childSourceGroundY = GROUND_Y + parentConnector.getY() - attachment.getY();
+                child.junctions.add(new Junction(parentConnector.getX(), childSourceGroundY, parentConnector.getZ(), -deltaY));
+            }
             if (state.depth < MAX_DEPTH) {
                 pending.addLast(new PendingPiece(child, space, state.depth + 1));
             }
@@ -258,6 +274,11 @@ public final class BastionRemnantGenerator {
 
     private record TemplateMob(String id, BPos anchor, double x, double y, double z, float yaw, float pitch,
                                boolean persistent, boolean cannotBeHunted, String mainHand) {
+        private boolean isInDecorationHeight(BPos origin) {
+            int anchorY = origin.getY() + anchor.getY();
+            return anchorY >= 1 && anchorY <= 512;
+        }
+
         private MobSpawn place(PlacedPiece piece, int pieceIndex) {
             BPos transformedAnchor = piece.rotation.rotate(anchor, BPos.ORIGIN).add(piece.origin);
             // StructureTemplate rotates precise positions about the center of the origin block.
@@ -300,6 +321,36 @@ public final class BastionRemnantGenerator {
     }
 
     private record PendingPiece(PlacedPiece piece, FreeSpace space, int depth) {
+    }
+
+    private static final class Assembly {
+        private final boolean keepLayout;
+        private final List<PlacedPiece> pieces;
+        private boolean hasPiglin;
+        private boolean hasBrute;
+
+        private Assembly(boolean keepLayout) {
+            this.keepLayout = keepLayout;
+            this.pieces = keepLayout ? new ArrayList<>() : List.of();
+        }
+
+        private boolean accept(PlacedPiece piece) {
+            if (keepLayout) {
+                pieces.add(piece);
+                return true;
+            }
+            for (TemplateMob mob : piece.template.mobs) {
+                if (!mob.isInDecorationHeight(piece.origin)) {
+                    continue;
+                }
+                if (mob.id.equals("minecraft:piglin")) {
+                    hasPiglin = true;
+                    return false;
+                }
+                hasBrute |= mob.id.equals("minecraft:piglin_brute");
+            }
+            return true;
+        }
     }
 
     private static final class FreeSpace {

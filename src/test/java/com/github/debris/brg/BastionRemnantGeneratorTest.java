@@ -9,6 +9,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class BastionRemnantGeneratorTest {
@@ -40,5 +41,10 @@ class BastionRemnantGeneratorTest {
     @Test
     void rejectsNeighboringChunk() {
         assertTrue(BastionRemnantGenerator.generate(999, 240, 192).isEmpty());
+    }
+
+    @Test
+    void allBruteFilterRejectsOrdinaryPiglins() {
+        assertFalse(BastionRemnantGenerator.hasOnlyBrutes(999, 16, 12));
     }
 }
